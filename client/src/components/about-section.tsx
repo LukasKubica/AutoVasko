@@ -10,7 +10,7 @@ export default function AboutSection() {
           <div className="order-2 lg:order-1 relative">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1632823471565-1ecdf2ec5be4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
                 alt="Moderní autoservis s profesionálním vybavením"
                 className="w-full h-[500px] object-cover"
               />

@@ -19,7 +19,7 @@ export default function OwnerSection() {
             <div className="grid lg:grid-cols-2 gap-8 items-center">
               <div className="text-center lg:text-left order-2 lg:order-1">
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400"
+                  src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400"
                   alt="Vaško - majitel autoservisu"
                   className="w-64 h-64 rounded-full mx-auto lg:mx-0 object-cover shadow-lg mb-6"
                 />
