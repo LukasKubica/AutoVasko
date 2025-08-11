@@ -72,10 +72,10 @@ export default function HeroSection() {
               <Button 
                 size="lg"
                 variant="outline"
-                className="border-2 border-white/30 text-white hover:bg-white hover:text-black font-semibold py-4 px-8 text-lg backdrop-blur-sm transition-all duration-300 hover:[&>svg]:text-black"
+                className="border-2 border-white/30 text-white hover:bg-white hover:text-black font-semibold py-4 px-8 text-lg backdrop-blur-sm transition-all duration-300"
                 onClick={() => document.getElementById('sluzby')?.scrollIntoView({ behavior: 'smooth' })}
               >
-                <Wrench className="w-5 h-5 mr-2" />
+                <Wrench className="w-5 h-5 mr-2 transition-colors duration-300" />
                 Naše služby
               </Button>
             </div>
