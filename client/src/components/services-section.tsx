@@ -8,7 +8,7 @@ import { services, getFeaturedServices } from "@/data/services";
 
 // Helper function to get icon component by name
 export const getIconComponent = (iconName: string) => {
-  const IconComponent = (LucideIcons as any)[iconName] || LucideIcons.Wrench;
+  const IconComponent = (LucideIcons as any)[iconName] || LucideIcons.Settings;
   return IconComponent;
 };
 
@@ -25,7 +25,7 @@ export default function ServicesSection() {
       title: "AUTOSERVIS", 
       description: "Výměna oleje, filtrů, servis brzd a náprav jsou nevyhnutné, aby vám auto spolehlivě sloužilo. Používáme ty nejkvalitnější díly a na ničem nešetříme.",
       image: "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
-      icon: "Wrench"
+      icon: "Settings"
     },
     {
       title: "PNEUSERVIS",

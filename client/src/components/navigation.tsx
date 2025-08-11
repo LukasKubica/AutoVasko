@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "wouter";
-import { Wrench, Menu } from "lucide-react";
+import { Settings, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
@@ -41,18 +41,21 @@ export default function Navigation() {
           <Link href="/">
             <div className="flex items-center cursor-pointer group">
               <div className="relative">
-                <div className="absolute inset-0 bg-accent/20 rounded-lg blur-lg group-hover:blur-xl transition-all duration-300"></div>
-                <div className="relative bg-gradient-to-br from-accent to-accent/80 p-2 rounded-lg shadow-lg">
-                  <Wrench className="h-6 w-6 text-white" />
+                <div className="absolute inset-0 bg-accent/30 rounded-full blur-xl group-hover:blur-2xl transition-all duration-300"></div>
+                <div className="relative bg-gradient-to-br from-accent via-accent to-yellow-400 p-3 rounded-full shadow-xl border-2 border-white/20">
+                  <Settings className="h-5 w-5 text-white animate-slow-spin group-hover:animate-spin" />
                 </div>
               </div>
-              <div className="ml-3">
-                <span className={`text-2xl font-bold transition-colors duration-300 ${
-                  isScrolled ? 'text-gray-900' : 'text-white'
-                }`}>
-                  Autoservis
-                </span>
-                <span className="text-2xl font-bold text-accent ml-1">Vaško</span>
+              <div className="ml-4">
+                <div className="flex items-baseline">
+                  <span className={`text-xl font-black transition-colors duration-300 ${
+                    isScrolled ? 'text-gray-900' : 'text-white'
+                  }`}>
+                    AUTO
+                  </span>
+                  <span className="text-xl font-black text-accent ml-0.5">SERVIS</span>
+                </div>
+                <div className="text-xs font-bold text-accent tracking-wider">VAŠKO</div>
               </div>
             </div>
           </Link>
@@ -95,14 +98,17 @@ export default function Navigation() {
                 <div className="flex flex-col space-y-6 mt-8">
                   <div className="flex items-center mb-8">
                     <div className="relative">
-                      <div className="absolute inset-0 bg-accent/20 rounded-lg blur-lg"></div>
-                      <div className="relative bg-gradient-to-br from-accent to-accent/80 p-2 rounded-lg shadow-lg">
-                        <Wrench className="h-6 w-6 text-white" />
+                      <div className="absolute inset-0 bg-accent/30 rounded-full blur-xl"></div>
+                      <div className="relative bg-gradient-to-br from-accent via-accent to-yellow-400 p-3 rounded-full shadow-xl border-2 border-white/20">
+                        <Settings className="h-5 w-5 text-white" />
                       </div>
                     </div>
-                    <div className="ml-3">
-                      <span className="text-xl font-bold text-gray-900">Autoservis</span>
-                      <span className="text-xl font-bold text-accent ml-1">Vaško</span>
+                    <div className="ml-4">
+                      <div className="flex items-baseline">
+                        <span className="text-lg font-black text-gray-900">AUTO</span>
+                        <span className="text-lg font-black text-accent ml-0.5">SERVIS</span>
+                      </div>
+                      <div className="text-xs font-bold text-accent tracking-wider">VAŠKO</div>
                     </div>
                   </div>
                   {navLinks.map((link) => (
