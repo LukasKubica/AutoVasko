@@ -36,7 +36,7 @@ export default function ReviewsSection() {
                   ))}
                 </div>
                 <span className="text-lg font-bold text-gray-800 mr-2">4,9</span>
-                <span className="text-gray-600 mr-4">| 158 recenzí</span>
+                <span className="text-gray-600 mr-4">| 43 recenzí</span>
                 <Button 
                   variant="outline" 
                   size="sm"
