@@ -46,11 +46,11 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Hlavní služby</h4>
             <ul className="space-y-2">
-              <li><Link href="/sluzby/diagnostika-elektro"><a className="text-gray-300 hover:text-primary transition-colors">Diagnostika</a></Link></li>
-              <li><Link href="/sluzby/vymeny-olej"><a className="text-gray-300 hover:text-primary transition-colors">Výměna olejů</a></Link></li>
-              <li><Link href="/sluzby/pneuservis-detail"><a className="text-gray-300 hover:text-primary transition-colors">Pneuservis</a></Link></li>
-              <li><Link href="/sluzby/geometrie"><a className="text-gray-300 hover:text-primary transition-colors">Geometrie 3D</a></Link></li>
-              <li><Link href="/sluzby/stk-kontrola"><a className="text-gray-300 hover:text-primary transition-colors">STK příprava</a></Link></li>
+              <li><Link href="/sluzby/diagnostika-elektro" className="text-gray-300 hover:text-primary transition-colors">Diagnostika</Link></li>
+              <li><Link href="/sluzby/vymeny-olej" className="text-gray-300 hover:text-primary transition-colors">Výměna olejů</Link></li>
+              <li><Link href="/sluzby/pneuservis-detail" className="text-gray-300 hover:text-primary transition-colors">Pneuservis</Link></li>
+              <li><Link href="/sluzby/geometrie" className="text-gray-300 hover:text-primary transition-colors">Geometrie 3D</Link></li>
+              <li><Link href="/sluzby/stk-kontrola" className="text-gray-300 hover:text-primary transition-colors">STK příprava</Link></li>
             </ul>
           </div>
 
