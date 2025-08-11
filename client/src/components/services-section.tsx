@@ -47,22 +47,20 @@ export default function ServicesSection() {
           </p>
         </div>
 
-        {/* Main Service Categories - Icons Only */}
-        <div className="grid md:grid-cols-3 gap-8 mb-20">
+        {/* Main Service Categories */}
+        <div className="grid md:grid-cols-3 gap-6 mb-16">
           {mainServices.map((service, index) => {
             const IconComponent = getIconComponent(service.icon);
             return (
-              <div key={index} className="text-center group cursor-pointer">
-                <div className="relative mb-6">
-                  <div className="absolute inset-0 bg-accent/20 rounded-full blur-2xl group-hover:blur-3xl transition-all duration-500"></div>
-                  <div className="relative bg-gradient-to-br from-accent to-accent/80 p-8 rounded-full shadow-2xl group-hover:shadow-accent/25 transition-all duration-300 transform group-hover:scale-110">
-                    <IconComponent className="w-12 h-12 text-white mx-auto" />
-                  </div>
-                </div>
-                <h3 className="text-2xl font-bold text-gray-800 group-hover:text-accent transition-colors duration-300">
-                  {service.title}
-                </h3>
-              </div>
+              <Card key={index} className="service-card cursor-pointer hover:shadow-lg transition-all duration-300 h-full">
+                <CardContent className="p-6 text-center h-full flex flex-col">
+                  <IconComponent className="w-8 h-8 mx-auto mb-3 text-primary" />
+                  <h3 className="font-semibold text-gray-800 mb-2">{service.title}</h3>
+                  <p className="text-sm text-gray-600 flex-1">
+                    {service.description}
+                  </p>
+                </CardContent>
+              </Card>
             );
           })}
         </div>
