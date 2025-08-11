@@ -90,8 +90,8 @@ export default function ContactSection() {
                 <div>
                   <h4 className="font-semibold text-gray-800 mb-1">Adresa</h4>
                   <p className="text-gray-600">
-                    Průmyslová 123<br />
-                    123 45 Praha 5
+                    Jednostranná 1<br />
+                    198 00 Praha 14
                   </p>
                 </div>
               </div>
@@ -100,8 +100,8 @@ export default function ContactSection() {
                 <Phone className="text-primary text-xl mr-4 mt-1 flex-shrink-0" />
                 <div>
                   <h4 className="font-semibold text-gray-800 mb-1">Telefon</h4>
-                  <a href="tel:+420123456789" className="text-gray-600 hover:text-primary transition-colors">
-                    +420 123 456 789
+                  <a href="tel:+420777030387" className="text-gray-600 hover:text-primary transition-colors">
+                    +420 777 030 387
                   </a>
                 </div>
               </div>
@@ -113,6 +113,9 @@ export default function ContactSection() {
                   <a href="mailto:info@autoservis-vasko.cz" className="text-gray-600 hover:text-primary transition-colors">
                     info@autoservis-vasko.cz
                   </a>
+                  <p className="text-sm text-gray-500 mt-1">
+                    Web: <a href="http://www.autoservis-vasko.cz" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">autoservis-vasko.cz</a>
+                  </p>
                 </div>
               </div>
 
@@ -138,8 +141,8 @@ export default function ContactSection() {
                 </h4>
                 <p className="text-gray-700 text-sm">
                   Pro urgentní případy mimo otevírací dobu volejte:{" "}
-                  <a href="tel:+420987654321" className="font-semibold hover:text-primary transition-colors">
-                    +420 987 654 321
+                  <a href="tel:+420777030387" className="font-semibold hover:text-primary transition-colors">
+                    +420 777 030 387
                   </a>
                 </p>
               </CardContent>

@@ -60,12 +60,12 @@ export default function Footer() {
             <div className="space-y-2 text-gray-300">
               <p className="flex items-center">
                 <span className="mr-2">📍</span>
-                Průmyslová 123, Praha 5
+                Jednostranná 1, Praha 14
               </p>
               <p className="flex items-center">
                 <span className="mr-2">📞</span>
-                <a href="tel:+420123456789" className="hover:text-primary transition-colors">
-                  +420 123 456 789
+                <a href="tel:+420777030387" className="hover:text-primary transition-colors">
+                  +420 777 030 387
                 </a>
               </p>
               <p className="flex items-center">
